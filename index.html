@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>RM STUDIO 證書交付</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#111111; --muted:#666666;
+    --card:#f5f5f7; --border:#e3e3e8;
+    --btn:#111111; --btn-fg:#ffffff;
+    --warn-bg:#fff8e6; --warn-fg:#7a5b00; --warn-border:#f0dd9e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#000000; --fg:#f5f5f7; --muted:#9a9aa3;
+      --card:#161618; --border:#2a2a2e;
+      --btn:#f5f5f7; --btn-fg:#000000;
+      --warn-bg:#2a2208; --warn-fg:#f0d98c; --warn-border:#4a3d12;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  main{max-width:520px;margin:0 auto;padding:40px 20px 56px}
+  h1{font-size:28px;margin:0 0 8px;letter-spacing:.02em}
+  .sub{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 28px}
+  .steps{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin-bottom:28px}
+  .steps h2{font-size:16px;margin:0 0 10px}
+  .steps ol{margin:0;padding-left:20px;line-height:1.9;font-size:15px}
+  .tool{display:block;text-decoration:none;background:var(--btn);color:var(--btn-fg);
+    border-radius:14px;padding:18px 20px;margin-bottom:12px;text-align:center}
+  .tool:active{opacity:.75}
+  .tool .name{display:block;font-size:18px;font-weight:700}
+  .tool .hint{display:block;font-size:13px;opacity:.65;margin-top:3px}
+  .rm{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin-top:28px}
+  .rm h2{font-size:16px;margin:0 0 8px}
+  .rm p{margin:0;font-size:15px;line-height:1.7;color:var(--muted)}
+  .warn{background:var(--warn-bg);color:var(--warn-fg);border:1px solid var(--warn-border);
+    border-radius:14px;padding:14px 18px;margin-top:20px;font-size:14px;line-height:1.7}
+  footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>RM STUDIO 證書交付</h1>
+  <p class="sub">請用 <strong>Safari</strong> 開啟本頁，選擇你購買時選的簽名工具安裝。</p>
+
+  <section class="steps">
+    <h2>交付步驟</h2>
+    <ol>
+      <li>點下方你選的工具，安裝到桌面。</li>
+      <li>打開工具，匯入客服給你的證書檔（p12＋描述檔）。</li>
+      <li>輸入客服給的證書密碼，完成設定即可簽名。</li>
+    </ol>
+  </section>
+
+  <div id="tools"></div>
+
+  <section class="rm">
+    <h2>選 RM 簽名的客人</h2>
+    <p>不用在此安裝。客服會另外給你專屬交付連結，點連結安裝後證書會自動匯入。</p>
+  </section>
+
+  <div class="warn">
+    安裝連結失效請聯絡客服重新提供。證書檔與密碼請勿轉傳給他人，轉傳造成失效不予補發。
+  </div>
+
+  <footer>RM STUDIO</footer>
+</main>
+
+<script>
+  // ===== 安裝連結（要換連結改這裡就好）=====
+  const TOOLS = [
+    { name: "萬能簽", hint: "點此安裝",
+      url: "https://xd.vip12.top//wz.php?url=https://xd.vip12.top//plist.php?MTc5ODA0MzY0OWd8zapqerKcmpeVjX96nZXIrHTfsKJo3I2qbM6cd6fdfp2y2JaEmM3HypzMlWaC25mwm62XgnwangbeifaWdpj4Stq5dwangbeimrLIhYml2ri4sdiVnY7cyaiL3K2nctuOqqhahaemYrG2X6eyNeXiKnayKSYzJVlZdjFrISVxIF9nICqcM6EoLCUf4St141jnNexzrHXf2aH0ca8c9uujZObg3V43IWtu5SAg5nSl3iooAksqksq" },
+    { name: "全能簽", hint: "點此安裝",
+      url: "https://xd.vip12.top//wz.php?url=https://xd.vip12.top//plist.php?MTc5ODA0MzY4MGeJu9FqerKcmpeVjX96nZXIrHTfsKJo3I2qbM6cd6fdfp2y2JaEmM3HypzMlWaC25m9idSXgnwangbeifaWdpj4Stq5dwangbeimrLIhYml2ri4sdiVnY7cyaiL3K2nctuOqqhahaemYrG2YuH3NWAnpiUx5Sx0pRlitrHlp7Tw6Ko1Zh5idubrdHafmKx141ktNuyypjMlWVl2r2WZtvFgIbal3Rv3IatzZhhahadKncgpvGlrHOz9mMhHKi" },
+    { name: "GBox", hint: "點此安裝",
+      url: "https://xd.vip12.top//wz.php?url=https://xd.vip12.top//plist.php?MTc5ODA0MzY5OYRgrtiZdNvSyam12ZatpNuwlnhahaaumyB3oGabM6aZZLZi2KY2I1jnN2xkcellWac27LNZt6to3bMhYl524uKsNqUmr3ZmXW82rHPpdeNrK3PxpZi2sOmfuCAnpvNmmbJ15N4tpKXebCZsdqczHwangbeigg5WxuHvaumtp2oCehdmEZrTQlIil2IGFxpi0paTagK2OmrLdZ9XEgHWj" },
+  ];
+
+  const box = document.getElementById("tools");
+  for (const t of TOOLS) {
+    const a = document.createElement("a");
+    a.className = "tool";
+    a.href = t.url;
+    const name = document.createElement("span");
+    name.className = "name";
+    name.textContent = t.name;
+    const hint = document.createElement("span");
+    hint.className = "hint";
+    hint.textContent = t.hint;
+    a.append(name, hint);
+    box.appendChild(a);
+  }
+</script>
+</body>
+</html>
