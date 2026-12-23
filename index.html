@@ -42,6 +42,13 @@
   .rm p{margin:0;font-size:15px;line-height:1.7;color:var(--muted)}
   .warn{background:var(--warn-bg);color:var(--warn-fg);border:1px solid var(--warn-border);
     border-radius:14px;padding:14px 18px;margin-top:20px;font-size:14px;line-height:1.7}
+  .tutorial{margin-top:28px}
+  .tutorial h2{font-size:18px;margin:0 0 12px}
+  .tutorial ol{margin:0;padding-left:20px;line-height:1.9;font-size:15px}
+  .tutorial .more{display:block;text-align:center;margin-top:16px;padding:14px;
+    border:1px solid var(--border);border-radius:14px;color:var(--fg);
+    text-decoration:none;font-weight:600;font-size:15px;background:var(--card)}
+  .tutorial .more:active{opacity:.75}
   footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
 </style>
 </head>
@@ -69,6 +76,18 @@
   <div class="warn">
     安裝連結失效請聯絡客服重新提供。證書檔與密碼請勿轉傳給他人，轉傳造成失效不予補發。
   </div>
+
+  <section class="tutorial">
+    <h2>安裝教學（精簡版）</h2>
+    <ol>
+      <li>用 Safari 開啟本頁。iOS 16 以上先開啟開發者模式：設定 &gt; 隱私權與安全性 &gt; 開發者模式，開啟後重新啟動。</li>
+      <li>點上方你購買的工具安裝，桌面出現圖示後等下載完成。</li>
+      <li>開啟時顯示「未受信任」：設定 &gt; 一般 &gt; VPN 與裝置管理，點信任。</li>
+      <li>打開工具 &gt; 證書，匯入客服給的 p12 與描述檔，輸入密碼。</li>
+      <li>匯入 IPA &gt; 選證書 &gt; 簽名 &gt; 安裝，完成。</li>
+    </ol>
+    <a class="more" href="tutorial.html">看完整教學與常見問題</a>
+  </section>
 
   <footer>RM STUDIO</footer>
 </main>

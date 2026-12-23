@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>安裝教學｜RM STUDIO</title>
+<style>
+  :root{
+    --bg:#ffffff; --fg:#111111; --muted:#666666;
+    --card:#f5f5f7; --border:#e3e3e8;
+    --btn:#111111; --btn-fg:#ffffff;
+    --warn-bg:#fff8e6; --warn-fg:#7a5b00; --warn-border:#f0dd9e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#000000; --fg:#f5f5f7; --muted:#9a9aa3;
+      --card:#161618; --border:#2a2a2e;
+      --btn:#f5f5f7; --btn-fg:#000000;
+      --warn-bg:#2a2208; --warn-fg:#f0d98c; --warn-border:#4a3d12;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  main{max-width:520px;margin:0 auto;padding:40px 20px 56px}
+  h1{font-size:28px;margin:0 0 8px;letter-spacing:.02em}
+  .sub{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 28px}
+  section{margin-bottom:28px}
+  h2{font-size:18px;margin:0 0 10px}
+  ol,ul{margin:0;padding-left:20px;line-height:1.9;font-size:15px}
+  p{font-size:15px;line-height:1.8;margin:0}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 20px}
+  .faq dt{font-weight:700;font-size:15px;margin-top:16px}
+  .faq dt:first-child{margin-top:0}
+  .faq dd{margin:4px 0 0;font-size:15px;line-height:1.8;color:var(--muted)}
+  .warn{background:var(--warn-bg);color:var(--warn-fg);border:1px solid var(--warn-border);
+    border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.7}
+  .back{display:block;text-align:center;margin-top:32px;padding:16px;
+    background:var(--btn);color:var(--btn-fg);border-radius:14px;
+    text-decoration:none;font-weight:700;font-size:16px}
+  .back:active{opacity:.75}
+  footer{margin-top:36px;text-align:center;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>安裝教學</h1>
+  <p class="sub">照順序做即可。卡住先看最後的常見問題，還是不行再聯絡客服，並附上錯誤畫面截圖。</p>
+
+  <section>
+    <h2>1. 前置準備</h2>
+    <ol>
+      <li>用 <strong>Safari</strong> 開啟交付頁（其他瀏覽器可能無法安裝）。</li>
+      <li>iOS 16 以上開啟開發者模式：設定 &gt; 隱私權與安全性 &gt; 開發者模式，開啟後依提示重新啟動。</li>
+      <li>重新啟動後跳出確認視窗，點「開啟」。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>2. 安裝簽名工具</h2>
+    <ol>
+      <li>回到交付頁，點你購買時選的工具（萬能簽／全能簽／GBox）。</li>
+      <li>跳出安裝提示點「安裝」，回到桌面等圖示下載完成（圖示變亮、不再灰色）。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. 處理「未受信任」</h2>
+    <p>第一次開啟若顯示「未受信任的企業級開發者」：</p>
+    <ol>
+      <li>設定 &gt; 一般 &gt; VPN 與裝置管理。</li>
+      <li>點該開發者名稱 &gt; 信任。</li>
+      <li>回到桌面重新開啟工具。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>4. 匯入證書</h2>
+    <ol>
+      <li>打開工具，進「證書」頁。</li>
+      <li>匯入客服給你的證書檔（p12 與描述檔，兩個都要）。</li>
+      <li>輸入客服給的證書密碼，匯入成功後設為預設證書。</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>選 RM 簽名的客人</h2>
+    <p>不用照上面步驟。點客服給你的專屬交付連結安裝，第一次開啟 RM 簽名，證書會自動匯入並設為預設，直接就能簽名。</p>
+  </section>
+
+  <section>
+    <h2>5. 簽第一個 App</h2>
+    <ol>
+      <li>在工具裡匯入 IPA 檔。</li>
+      <li>選擇你的證書，點「簽名」等完成。</li>
+      <li>點「安裝」，回到桌面等圖示下載完成再開啟。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>常見問題</h2>
+    <dl class="faq">
+      <dt>無法驗證 App 完整性</dt>
+      <dd>先刪掉桌面舊版再重新安裝。若還是失敗，可能是證書綁錯裝置或安裝連結已過期，請聯絡客服處理。</dd>
+      <dt>未受信任的企業級開發者</dt>
+      <dd>照上方第 3 步到「VPN 與裝置管理」點信任即可。</dd>
+      <dt>安裝卡住不動</dt>
+      <dd>換個網路（Wi-Fi／行動網路互換）再試，或重新啟動手機後重新安裝。</dd>
+      <dt>證書到期</dt>
+      <dd>證書有使用期限，到期後簽的 App 會打不開。請聯絡客服續費更換新證書。</dd>
+      <dt>證書可以給朋友用嗎</dt>
+      <dd>不行。證書綁定你的裝置，轉傳給他人也無法使用，轉傳造成失效不予補發。</dd>
+    </dl>
+  </section>
+
+  <div class="warn">
+    證書檔與密碼請勿轉傳給他人。安裝連結失效請聯絡客服重新提供。
+  </div>
+
+  <a class="back" href="index.html">回交付頁安裝</a>
+
+  <footer>RM STUDIO</footer>
+</main>
+</body>
+</html>
